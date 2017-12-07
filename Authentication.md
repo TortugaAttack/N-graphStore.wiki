@@ -7,9 +7,9 @@ You have 3 methods to secure N-graphStore.
 
 N-graphStore provides a small User managment system where admins and users can be added and removed.
 
-Updates and Uploads are User protected.
+Updates and Uploads are User protected (But you can also protect the sparql endpoint).
 
-Creating Users can only be done by admins.
+Creating Users can only be done by admins. 
 
 The initial admin has the credentials: 'admin':'123456' (you should obviously change the password!
 
