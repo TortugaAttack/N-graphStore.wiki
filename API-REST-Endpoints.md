@@ -1,6 +1,6 @@
 There are several REST Endpoints:
 
-#RDF
+# RDF
 
 To use the rdf rest endpoints such as SPARQL and SPARQL Update use the following:
 
