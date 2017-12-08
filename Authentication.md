@@ -13,4 +13,4 @@ Creating Users can only be done by admins.
 
 The initial admin has the credentials: 'admin':'123456' (you should obviously change the password!
 
-Every password is encrypted with bcrypt and more than 11 rounds so even if the database gets lost, it would be hart to achieve the passwords (as long as users do not use 'password' or such)
+Every password is hashed to SHA256 first and then will be encrypted with bcrypt using 11 rounds so even if the database gets lost, it would be hart to achieve the passwords (as long as users do not use 'password' or such)
