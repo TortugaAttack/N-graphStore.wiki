@@ -3,7 +3,7 @@ You have 3 methods to secure N-graphStore.
 
 * None (which is obviously only if you want to test it)
 * Basic (Using basic authentication to login users)
-* Form (Update API is not reachable any more only by using the frontend) (DEFAULT)
+* Form (Update API is not reachable any more only by using the frontend or csrf token) (DEFAULT)
 
 N-graphStore provides a small User managment system where admins and users can be added and removed.
 
