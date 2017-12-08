@@ -9,7 +9,8 @@ N-graphStore provides a small User managment system where admins and users can b
 
 Updates and Uploads are User protected (But you can also protect the sparql endpoint).
 
-Creating Users can only be done by admins. 
+Creating and Deleting Users can only be done by admins. 
+One admin may never delete another admin.
 
 The initial admin has the credentials: 
 
