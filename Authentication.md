@@ -11,6 +11,6 @@ Updates and Uploads are User protected (But you can also protect the sparql endp
 
 Creating Users can only be done by admins. 
 
-The initial admin has the credentials: **admin**:**&*#uphsd8906823o&*F^SDAG8o**
+The initial admin has the credentials: **admin**:_&*#uphsd8906823o&*F^SDAG8o_
 
 Every password is hashed to SHA256 first and then will be encrypted with bcrypt using 11 rounds so even if the database gets lost, it would be hart to achieve the passwords (as long as users do not use 'password' or such)
