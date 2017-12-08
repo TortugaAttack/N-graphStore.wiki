@@ -18,5 +18,6 @@ The initial admin has the credentials:
 
 **Password:** _&*#uphsd8906823o&*F^SDAG8o_
 
+!!! You should obviously change the passwor immediatly !!!
 
 Every password is hashed to SHA256 first and then will be encrypted with bcrypt using 11 rounds so even if the database gets lost, it would be hart to achieve the passwords (as long as users do not use 'password' or such)
