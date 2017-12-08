@@ -20,4 +20,4 @@ The initial admin has the credentials:
 
 !!! You should obviously change the password immediatly !!!
 
-Every password is hashed to SHA256 first and then will be encrypted with bcrypt using 11 rounds so even if the database gets lost, it would be hart to achieve the passwords (as long as users do not use 'password' or such)
+Every password is hashed to SHA256 first and then will be encrypted with bcrypt using 11 rounds so even if the database gets lost, it would be hart to decrypt the passwords (as long as users do not use 'password' and such)
