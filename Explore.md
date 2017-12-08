@@ -36,8 +36,7 @@ The update json string will have to look as follows:
         "object": "new object",
         "graph": "new graph"
       }
-    },
-     ...
+    }
   ]
 }
 ```
