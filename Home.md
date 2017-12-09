@@ -13,3 +13,5 @@ It will be build with docker so no one needs any configuration anymore.
 | UPDATE Parser | Create an Update Parser according to SPARQL 1.1. spec|
 | SPARQL Pipeline | connect the query planner with the storage and web |
 | Query Planner | Finish the Query Planner |
+| Documentation | Javadoc & wiki & comments |
+| Logging | |
