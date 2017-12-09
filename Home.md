@@ -8,7 +8,7 @@ It will be build with docker so no one needs any configuration anymore.
 ## TODO
 
 | Task  | Description |
-|:------|------------:|
+|:------|:------------|
 | SPARQL Parser | Instead of the only BGP DirtySelectSPARQLParser create one that parses according to the complete SPARQL spec |
 | UPDATE Parser | Create an Update Parser according to SPARQL 1.1. spec|
 | SPARQL Pipeline | connect the query planner with the storage and web |
