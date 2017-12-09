@@ -9,7 +9,8 @@ But the graph is wrong. Oh no!
 [![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_5.png](https://s17.postimg.org/ndz0pb01r/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_5.png)](https://postimg.org/image/xba1id7nf/)
 Done
 [![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_6.png](https://s17.postimg.org/qxkyf3v1r/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_6.png)](https://postimg.org/image/6dg4gmfaj/)
-Check again and the quad-triple was updated
+Check again (this time logged out) and the quad-triple was updated
+
 ## Background
 
 In our explore view we provide the possibility to search for one resource, literal or blank node.
