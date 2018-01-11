@@ -9,8 +9,7 @@ It will be build with docker so no one needs any configuration anymore.
 
 | Task  | Description |
 |:------|:------------|
-| Query Parser | use Jena Query for now. |
-| SPARQL Pipeline | connect the query planner with the storage and web |
-| Query Planner | Finish the Query Planner |
+| Update Planner | User QueryPlanner to get where clase done |
+| Query Planner | left: ORDER BY, OFFSET, FILTER, SUBQUERIES |
 | Documentation | Javadoc & wiki & comments |
 | Logging | |
