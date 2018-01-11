@@ -4,12 +4,12 @@
 First we check a Resource. In this case the dbpedia resource Hawaii.
 
 But the graph is wrong. Oh no!
-[![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_4.png](https://s17.postimg.org/cr57jvzm7/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_4.png)](https://postimg.org/image/pijdqe9e3/)
  Lets change that quickly! 
-[![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_5.png](https://s17.postimg.org/ndz0pb01r/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_5.png)](https://postimg.org/image/xba1id7nf/)
+[![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_4.png](https://s17.postimg.org/cr57jvzm7/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_4.png)](https://postimg.org/image/pijdqe9e3/)
 Done
-[![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_6.png](https://s17.postimg.org/qxkyf3v1r/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_6.png)](https://postimg.org/image/6dg4gmfaj/)
+[![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_5.png](https://s17.postimg.org/ndz0pb01r/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_5.png)](https://postimg.org/image/xba1id7nf/)
 Check again (this time logged out) and the quad-triple was updated
+[![Screenshot-2017-12-9_N-graph_Store_-_SPARQL_6.png](https://s17.postimg.org/qxkyf3v1r/Screenshot-2017-12-9_N-graph_Store_-_SPARQL_6.png)](https://postimg.org/image/6dg4gmfaj/)
 
 ## Background
 
