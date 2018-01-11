@@ -10,6 +10,6 @@ It will be build with docker so no one needs any configuration anymore.
 | Task  | Description |
 |:------|:------------|
 | Update Planner | User QueryPlanner to get where clase done |
-| Query Planner | left: ORDER BY, OFFSET, FILTER, SUBQUERIES |
+| Query Planner | left: {ORDER BY, OFFSET}(plan is modelled, just needs to be implemented), FILTER, SUBQUERIES (Recursion) |
 | Documentation | Javadoc & wiki & comments |
 | Logging | |
