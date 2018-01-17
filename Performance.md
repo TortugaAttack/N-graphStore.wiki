@@ -6,11 +6,11 @@ SELECT  ?type ?prop ?val  WHERE
   <http://data.semanticweb.org/organization/yahoo-research> ?prop ?val    
 } 
 ```
-have a very good performance as you can see in the following table.
+have a very good performance as you can see in the following table (the benchmark only contains such simple queries.
 [![nrapheval.png](https://s14.postimg.org/x7v8ogs0x/nrapheval.png)](https://postimg.org/image/a6enipsd9/)
 
 
-Problematic Queries are such as, which took up to 9s on a 300.000 triples Semantic Web Dog Food dataset
+Problematic Queries as the following one, took up to 9s on a 300.000 triples Semantic Web Dog Food dataset (not in the upper benchmark)
 ```
 PREFIX  geo:  <http://www.w3.org/2003/01/geo/wgs84_pos#>  
 PREFIX  swrc: <http://swrc.ontoware.org/ontology#>  
@@ -33,4 +33,4 @@ SELECT  ?title ?year  WHERE
   ?x dc:creator ?creator    
 } 
 ```
-`?x` is very specific but the current planner does not use this information.
+Problem: `?x` is very specific but the current planner does not use this information.
