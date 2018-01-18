@@ -34,3 +34,7 @@ SELECT  ?title ?year  WHERE
 } 
 ```
 Problem: `?x` is very specific but the current planner does not use this information.
+
+## API
+If you need a triple store just for your application you can add the ngraphstore.query api to your project and use the DefaultSPARQLProcessor. 
+This will be much faster than the actual REST API provided. 
