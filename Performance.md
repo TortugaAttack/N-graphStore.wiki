@@ -7,7 +7,7 @@ SELECT  ?type ?prop ?val  WHERE
 } 
 ```
 have a very good performance as you can see in the following table (the benchmark only contains such simple queries.
-[![nrapheval.png](https://s14.postimg.org/x7v8ogs0x/nrapheval.png)](https://postimg.org/image/a6enipsd9/)
+[![nrapheval.png](https://s14.postimg.org/699rc8h2p/nrapheval.png)](https://postimg.org/image/mx19eqbu5/)
 
 
 Problematic Queries as the following one, took up to 9s on a 300.000 triples Semantic Web Dog Food dataset (not in the upper benchmark)
